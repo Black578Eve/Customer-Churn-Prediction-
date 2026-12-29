@@ -18,9 +18,7 @@ Target: **Churn** (1 = Leave, 0 = Stay)
 - Algorithm: XGBoost Classifier
 - Train/Test split: 80% train, 20% test
 - Metrics: Accuracy, Precision, Recall, F1 Score
-
-## Results
-- Accuracy: [fill from your app]
-- Precision: [fill from your app]
-- Recall: [fill from your app]
-- F1 Score: [fill from your app]
+- Accuracy
+- Precision
+- Recall
+- F1 Score
