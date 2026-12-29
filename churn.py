@@ -5,7 +5,7 @@ from xgboost import XGBClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
 
-st.title("🏧Customer Churn Prediction")
+st.title("🏦 Customer Churn Prediction")
 
 # 1. DATA
 data = {
@@ -61,7 +61,7 @@ st.write("F1 Score:", round(f1_score(y_test, pred), 2))
 st.divider()
 
 # 3. INPUT
-st.subheader(" 🏦 Try Your Own Customer")
+st.subheader(" 🏧 Try Your Own Customer")
 tenure = st.slider("Tenure (months)", 1, 72, 12)
 monthly = st.slider("Monthly Charges", 25, 120, 70)
 tickets = st.slider("Support Tickets", 0, 5, 1)
